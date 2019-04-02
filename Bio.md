@@ -1,4 +1,4 @@
-![](http://github.com/pchang4/ux_portfolio/me.jpg)
+![](https://github.com/pchang4/ux_portfolio/blob/master/me.jpg?raw=true)
 
 # 300 Word Bio
 
