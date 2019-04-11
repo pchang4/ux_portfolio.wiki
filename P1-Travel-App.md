@@ -1,20 +1,19 @@
-Overview
-Definition
-What is this? Why does it exist? Goals? Who are you? Bio content?
+# Overview
+# Definition
+* What is this? Why does it exist? Goals? Who are you? Bio content?
+* Be consistent
+* Be clear
+* Have Expectations
 
-Be consistent
-Be clear
-Have Expectations
-Discovery
-Explain your Design Discovery.
+# Discovery
+* Explain your Design Discovery.
+* Site?
+* Experience Map?
+* Interviews?
+* testing, research?
 
-Site?
-Experience Map?
-Interviews?
-testing, research?
-Design
-Why does it look like this?
-
-What is your brand identity?
-type, color, etc.
-Do not Design by Google searches?
+# Design
+* Why does it look like this?
+* What is your brand identity?
+* type, color, etc.
+* Do not Design by Google searches?
