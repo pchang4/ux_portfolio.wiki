@@ -15,6 +15,6 @@ I am a growing graphic designer inspiring to get into the web/application design
 
 # Elevator Pitch
 
-As a designer, I want to change the way people think.
+I want to change the way people think through design.
 
 
