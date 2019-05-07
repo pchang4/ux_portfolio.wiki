@@ -1,29 +1,10 @@
-# Overview
-# Definition
-* What is this? Why does it exist? Goals? Who are you? Bio content?
-* Be consistent
-* Be clear
-* Have Expectations
 
 This project was to create a website for a nonprofit nature startup located in Spokane called, "Inland Northwest Nature Connection." This group purpose is to promote the integration between nature with education and the community. One of their major goals was donations and sponsorships to eventually get a nature preserve within Spokane Valley.
 
-# Discovery
-* Explain your Design Discovery.
-* Site?
-* Experience Map?
-* Interviews?
-* testing, research?
+A nonprofit that attempts to spread awareness and education about nature through direct connections with schools and recreational programs. They are based in Spokane, Washington. Events occur seasonally, mostly within spring and summer. They seem to have multiple events revolving around animals, camping, and other outdoor activity.Core Values:Direct experiences with the natural environment of the Inland NorthwestEncourages curiosity, citizenship, and creativity through joyful and thoughtful explorations. Believes in education inspires conservation and environmental…
 
 Researching other nature conservation sites
 Interview with Amy and Autumn
 Sorting through the existing resources of INNC
 
-
-
-# Design
-* Why does it look like this?
-* What is your brand identity?
-* type, color, etc.
-* Do not Design by Google searches?
-
-
+End Goals:  Nature Center Provide opportunities for people to engage with nature  A hub for other volunteer programs/groups  Current Goals:  Have an easy way for people to donate/volunteer  Have a look and cause to present to potential partners  Social media, internet and/or community presence
