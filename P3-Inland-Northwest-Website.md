@@ -9,6 +9,9 @@ Researching other nature conservation sites
 Interview with Amy and Autumn
 Sorting through the existing resources of INNC
 
+# Design
+[Invision Prototype link](http://pchang.design/innc/)
+
 # Why
 End Goals:  Nature Center Provide opportunities for people to engage with nature  A hub for other volunteer programs/groups  Current Goals:  Have an easy way for people to donate/volunteer  Have a look and cause to present to potential partners  Social media, internet and/or community presence
 
