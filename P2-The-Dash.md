@@ -9,6 +9,7 @@ Computer Science MajorLoves Exploring
 Enjoys traveling ( Japan)Color - More mellow tones
 Strong Familial ties
 Likes more organic / natural styles
+
 ![](https://s3.invisionapp-cdn.com/storage.invisionapp.com/boards/files/188987901.jpg?x-amz-meta-iv=1&x-amz-meta-ck=a5dfb7da49fdadfb4f162e9b3cdc7498&AWSAccessKeyId=AKIAJFUMDU3L6GTLUDYA&Expires=1559347200&Signature=Frgiuywk8BNx7NSktb2WH21V5hI%3D)
 ![](https://s3.invisionapp-cdn.com/storage.invisionapp.com/boards/files/188987903.jpg?x-amz-meta-iv=1&x-amz-meta-ck=a5dfb7da49fdadfb4f162e9b3cdc7498&AWSAccessKeyId=AKIAJFUMDU3L6GTLUDYA&Expires=1559347200&Signature=Dc6fS9eeCdIAZECtMjpj%2BBk%2Bk2s%3D)
 
