@@ -14,3 +14,4 @@ The results form the minor showcase showed a large amount of interest for this p
 This project was a success, however; through observations, I noticed there could be improvements. I could add digital interactions with the screen or gesture inputs to balance the amount of digital interaction with the amount of physical interaction. Another issue was the iPad itself. When holding the iPad or another smart device, the user’s ability to interact with the book was more limited than say if it could be connected to a headset. These are potential adjustments to this idea moving forward.
 
 
+[Invision](https://projects.invisionapp.com/boards/K83VE47ZTGB/)
